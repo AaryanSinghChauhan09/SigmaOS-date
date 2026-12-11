@@ -42,8 +42,8 @@ fn main() -> ExitCode {
             }
         } else if let Some(v) = a.strip_prefix("--set=") {
             set_time = Some(v.to_string());
-        } else if a.starts_with("+") {
-            format = Some(a[1..].to_string());
+        } else if let Some(f) = a.strip_prefix('+') {
+            format = Some(f.to_string());
         } else {
             // MMDDhhmm[[CC]YY][.ss]
             set_time = Some(a.clone());
