@@ -174,7 +174,7 @@ pub fn parse_compact(s: &str) -> Option<i64> {
         _ => return None,
     };
     let days = days_from_civil(year, month as u32, day as u32);
-    Some(days * 86400 + hour as i64 * 3600 + min as i64 * 60 + sec as i64)
+    Some(days * 86400 + hour * 3600 + min * 60 + sec)
 }
 
 fn days_from_civil(y: i64, m: u32, d: u32) -> i64 {
