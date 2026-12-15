@@ -10,7 +10,7 @@ fn formats_epoch() {
 #[test]
 fn formats_known() {
     // 2024-02-29 12:30:45 UTC
-    let t = 1709214645;
+    let t = 1709209845;
     let s = format_time(t, "%Y-%m-%d %H:%M:%S");
     assert_eq!(s, "2024-02-29 12:30:45");
 }
