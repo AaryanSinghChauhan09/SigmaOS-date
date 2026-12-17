@@ -24,3 +24,7 @@ cargo fmt --check
 ## Component notes
 
 - date — print or set the system date and time
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-date-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
