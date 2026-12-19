@@ -1,6 +1,6 @@
 ---
 name: sigmaos-date-maintenance
-description: Maintain SigmaOS-date (system): date — print or set the system date and time
+description: "Maintain SigmaOS-date (system): date — print or set the system date and time"
 ---
 
 # SigmaOS-date Maintenance & Parity Skill
