@@ -4,7 +4,7 @@ date — print or set the system date and time
 
 ## Overview
 
-`SigmaOS-date` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-date` — date — print or set the system date and time. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
