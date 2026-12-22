@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  date
+- Provides:  `date`
 depends_on = 
 
 maturity
