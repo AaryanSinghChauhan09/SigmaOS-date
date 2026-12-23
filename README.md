@@ -1,6 +1,6 @@
 # SigmaOS-date
 
-- **Description:** date — print or set the system date and time
+- **Description:** Print or set the system date and time
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~277 non-empty LOC
 - **Tests:** `tests/` present

@@ -1,6 +1,6 @@
 # SigmaOS-date Component Wiki
 
-date — print or set the system date and time
+Print or set the system date and time
 
 ## Overview
 

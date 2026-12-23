@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-date` code, tests, manifests, or docu
 |-------|-------|
 | **Name** | `SigmaOS-date` |
 | **Kebab** | `date` |
-| **Description** | date — print or set the system date and time |
+| **Description** | Print or set the system date and time |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |

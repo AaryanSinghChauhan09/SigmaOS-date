@@ -3,7 +3,7 @@
 ## Component
 
 - **Name:** SigmaOS-date
-- **Description:** date — print or set the system date and time
+- **Description:** Print or set the system date and time
 - **Manifest:** `COMPONENT.toml`
 - **Agent rules:** `AGENTS.md`
 

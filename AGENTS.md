@@ -23,7 +23,7 @@ cargo fmt --check
 
 ## Component notes
 
-- date — print or set the system date and time
+- Print or set the system date and time
 
 ## Repository Skill
 

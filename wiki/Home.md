@@ -1,10 +1,10 @@
 # SigmaOS-date
 
-date — print or set the system date and time
+Print or set the system date and time
 
 ## Overview
 
-`SigmaOS-date` — date — print or set the system date and time. It follows the fleet-wide
+`SigmaOS-date` — Print or set the system date and time. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
